@@ -1,16 +1,14 @@
 import { Router } from "express";
+import  httpStatus  from "http-status";
+const router:Router=Router()
 
-const router: Router = Router();
+router.get("/",(req,res)=>{
+    res.status(httpStatus.OK).json([{
+        name:"nahid",
+        age:21
+    }])
+})
 
-router.get("/", (req, res) => {
-  res.status(200).json([
-    {
-      name: "nahid",
-      age: 21,
-    },
-  ]);
-});
-
-const userRouter = router;
+const userRouter = router
 
 export default userRouter;

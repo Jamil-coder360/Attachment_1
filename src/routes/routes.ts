@@ -1,15 +1,15 @@
 import { Router } from "express";
 import userRouter from "../modules/user/user.routes";
 
-const router: Router = Router();
 
-const moduleRoutes = [
-  {
-    path: "/user",
-    route: userRouter,
-  },
+const router:Router=Router();
+const moduleRoute =[
+    {
+        path:"/user",
+        route:userRouter
+    }
 ];
 
-moduleRoutes.forEach((route) => router.use(route.path, route.route));
+moduleRoute.forEach((route=>router.use(route.path,route.route)))
 
-export default router;
+export default router ;
