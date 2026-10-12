@@ -8,13 +8,14 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "contract:emit": "prisma contract emit"
+    "postinstall": "prisma generate"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@prisma/client": "^6.19.3",
     "@types/cookie-parser": "^1.4.10",
     "@types/cors": "^2.8.19",
     "@types/multer": "^2.3.0",
@@ -24,12 +25,12 @@
     "express": "^5.2.1",
     "http-status": "^2.1.0",
     "multer": "^2.4.0",
-    "nodemon": "^1.14.10",
-    "prisma": "^8.0.0-rc.22"
+    "nodemon": "^1.14.10"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.4",
+    "prisma": "^6.19.3",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }

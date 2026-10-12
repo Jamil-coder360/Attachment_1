@@ -1,14 +1,11 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-const express_1 = require("express");
-const router = (0, express_1.Router)();
+import { Router } from "express";
+import httpStatus from "http-status";
+const router = Router();
 router.get("/", (req, res) => {
-    res.status(200).json([
-        {
+    res.status(httpStatus.OK).json([{
             name: "nahid",
-            age: 21,
-        },
-    ]);
+            age: 21
+        }]);
 });
 const userRouter = router;
-exports.default = userRouter;
+export default userRouter;
